@@ -1,0 +1,16 @@
+2026-02-20 15:26:47,743 - FileSystemWatcher - INFO - Watcher initialized: FileSystemWatcher
+2026-02-20 15:26:47,744 - FileSystemWatcher - INFO - Monitoring folder: AI_Employee_Vault\Drop
+2026-02-20 15:26:47,745 - FileSystemWatcher - INFO - Starting FileSystemWatcher loop
+2026-02-20 15:28:17,755 - FileSystemWatcher - INFO - Found 1 new items
+2026-02-20 15:28:17,760 - FileSystemWatcher - INFO - Created action file: FILE_20260220_152817_Testfile.txt.md
+2026-02-20 15:28:47,796 - FileSystemWatcher - INFO - Found 1 new items
+2026-02-20 15:28:47,800 - FileSystemWatcher - INFO - Created action file: FILE_20260220_152847_Testfile.txt.md
+2026-02-20 15:39:17,939 - FileSystemWatcher - INFO - Found 1 new items
+2026-02-20 15:39:17,952 - FileSystemWatcher - INFO - Created action file: FILE_20260220_153917_Test_File.txt.md
+2026-02-20 15:46:48,005 - FileSystemWatcher - INFO - Found 1 new items
+2026-02-20 15:46:48,020 - FileSystemWatcher - INFO - Created action file: FILE_20260220_154648_Test1.txt.md
+2026-02-20 15:49:48,039 - FileSystemWatcher - INFO - Found 1 new items
+2026-02-20 15:49:48,044 - FileSystemWatcher - INFO - Created action file: FILE_20260220_154948_Test2.txt.md
+2026-02-20 15:54:48,086 - FileSystemWatcher - INFO - Found 1 new items
+2026-02-20 15:54:48,108 - FileSystemWatcher - INFO - Created action file: FILE_20260220_155448_Test3.txt.md
+2026-02-20 16:00:47,816 - FileSystemWatcher - INFO - Watcher interrupted by user
